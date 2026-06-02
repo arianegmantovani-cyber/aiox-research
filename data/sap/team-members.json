@@ -1,0 +1,109 @@
+[
+  {
+    "id": "tm-001",
+    "name": "Ana Souza",
+    "level": "N2",
+    "modules": [
+      { "module": "Nota Fiscal Saída", "skill": "advanced" },
+      { "module": "Emissão NF", "skill": "advanced" },
+      { "module": "MDF-e", "skill": "intermediate" },
+      { "module": "Faturamento", "skill": "intermediate" }
+    ],
+    "shift": "morning",
+    "active": true,
+    "email": "ana.souza@empresa.com"
+  },
+  {
+    "id": "tm-002",
+    "name": "Carlos Lima",
+    "level": "N2",
+    "modules": [
+      { "module": "Faturamento", "skill": "advanced" },
+      { "module": "Contas a Receber", "skill": "advanced" },
+      { "module": "Financeiro", "skill": "intermediate" },
+      { "module": "Nota Fiscal Saída", "skill": "basic" }
+    ],
+    "shift": "afternoon",
+    "active": true,
+    "email": "carlos.lima@empresa.com"
+  },
+  {
+    "id": "tm-003",
+    "name": "Fernanda Costa",
+    "level": "Senior",
+    "modules": [
+      { "module": "Nota Fiscal Saída", "skill": "advanced" },
+      { "module": "Emissão NF", "skill": "advanced" },
+      { "module": "MDF-e", "skill": "advanced" },
+      { "module": "Faturamento", "skill": "advanced" },
+      { "module": "Contas a Receber", "skill": "intermediate" }
+    ],
+    "shift": "morning",
+    "active": true,
+    "email": "fernanda.costa@empresa.com"
+  },
+  {
+    "id": "tm-004",
+    "name": "Ricardo Alves",
+    "level": "N2",
+    "modules": [
+      { "module": "Gestão de Materiais", "skill": "advanced" },
+      { "module": "Compras", "skill": "intermediate" },
+      { "module": "Logística", "skill": "basic" }
+    ],
+    "shift": "night",
+    "active": true,
+    "email": "ricardo.alves@empresa.com"
+  },
+  {
+    "id": "tm-005",
+    "name": "Juliana Martins",
+    "level": "N2",
+    "modules": [
+      { "module": "Financeiro", "skill": "advanced" },
+      { "module": "Contas a Receber", "skill": "advanced" },
+      { "module": "Faturamento", "skill": "basic" }
+    ],
+    "shift": "afternoon",
+    "active": true,
+    "email": "juliana.martins@empresa.com"
+  },
+  {
+    "id": "tm-006",
+    "name": "Pedro Santos",
+    "level": "N2",
+    "modules": [
+      { "module": "Emissão NF", "skill": "basic" },
+      { "module": "Nota Fiscal Saída", "skill": "none" },
+      { "module": "MDF-e", "skill": "none" }
+    ],
+    "shift": "morning",
+    "active": true,
+    "email": "pedro.santos@empresa.com"
+  },
+  {
+    "id": "tm-007",
+    "name": "Marina Oliveira",
+    "level": "N2",
+    "modules": [
+      { "module": "Controle de Qualidade", "skill": "advanced" },
+      { "module": "Gestão de Materiais", "skill": "intermediate" }
+    ],
+    "shift": "afternoon",
+    "active": true,
+    "email": "marina.oliveira@empresa.com"
+  },
+  {
+    "id": "tm-008",
+    "name": "Rafael Pereira",
+    "level": "N2",
+    "modules": [
+      { "module": "Nota Fiscal Saída", "skill": "none" },
+      { "module": "Emissão NF", "skill": "none" },
+      { "module": "Faturamento", "skill": "none" }
+    ],
+    "shift": "morning",
+    "active": true,
+    "email": "rafael.pereira@empresa.com"
+  }
+]

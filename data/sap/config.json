@@ -1,0 +1,16 @@
+{
+  "modules": [
+    "Nota Fiscal Saída",
+    "Emissão NF",
+    "MDF-e",
+    "Faturamento",
+    "Contas a Receber",
+    "Gestão de Materiais",
+    "Compras",
+    "Financeiro",
+    "Controle de Qualidade",
+    "Logística"
+  ],
+  "slaThresholdHours": 8,
+  "overloadThreshold": 10
+}
